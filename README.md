@@ -49,7 +49,7 @@ npm run dev
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Developed by
 
 ### Siddesh Rizwani
 
